@@ -1,0 +1,1 @@
+docker run --gpus all --cpus="8.0" -it --workdir="/home/aluno_paulosantana" --volume /raid/aluno_paulosantana:/raid/aluno_paulosantana --volume /home/aluno_paulosantana/repositories:/home/aluno_paulosantana/repositories -e HF_HUB_CACHE=/raid/aluno_paulosantana/hf-hub-cache --name paulo-pytorch pytorch/pytorch:2.9.0-cuda12.8-cudnn9-devel
